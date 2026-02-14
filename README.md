@@ -28,7 +28,7 @@ p {
   display: inline-block;
   margin: 15px;
   padding: 12px 25px;
-  background: white;
+  background: blue;
   color: #87CEEB;
   text-decoration: none;
   border-radius: 30px;
@@ -53,7 +53,7 @@ p {
 </head>
 <body>
 <header>
-  <h1>Hey! I'm Your Name 💙</h1>
+  <h1>Hey,Dear hubby! I'm Dipu💙</h1>
   <p>Welcome to my cute sky world ✨</p>
   <a href="#" class="btn">About Me</a>
   <a href="#" class="btn">Contact</a>
